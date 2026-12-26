@@ -1,0 +1,7 @@
+__pycache__/
+colab_runs/
+kaggle_runs/
+# Local run history: names of other projects and their commands
+usage_log.csv
+# Personal budget notes
+PLAN.md
